@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mondo Supercar - Modelli</title>
+
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    overscroll-behavior: contain;
+    background-color: black;
+  }
+
+  section {
+    height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 3em;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+  }
+
+  .car-img {
+    width: 1000px;
+    height: auto;
+    object-fit: contain;
+  }
+
+    /* Pulsante Home fisso in alto */
+  .home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 1000;
+  }
+
+  .home-button:hover {
+    background-color: white;
+    transform: scale(1.05);
+  }
+</style>
+</head>
+
+<body>
+
+  <a href="index.html">
+  <button class="home-button">Home</button>
+  </a>
+
+
+  <section id="f80">
+    <h1>Ferrari F80</h1>
+    <img src="https://cdn.veloce.it/wp-content/uploads/webp/2024/10/ferrari-f80-hypercar-6-1360x765.webp" alt="Foto Pagani Utopia" class="car-img">
+  </section>
+
+  <section id="utopia">
+    <h1>Pagani Utopia</h1>
+    <img src="paganiutopia.png" alt="Foto Pagani Utopia" class="car-img">
+  </section>
+
+  <section id="jesko">
+    <h1>Koenigsegg Jesko</h1>
+    <img src="jesko.png" alt="Foto Koenigsegg Jesko" class="car-img">
+  </section>
+
+  <script src="https://www.gdprset.it/widget/gdpr-it-1.js" type="text/javascript"></script>
+</body>
+</html>

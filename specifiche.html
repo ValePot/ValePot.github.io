@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mondo Supercar - Modelli</title>
+
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    overscroll-behavior: contain;
+    background-color: black;
+  }
+
+  section {
+    height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 3em;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+  }
+
+  .car-img {
+    width: 1000px;
+    height: auto;
+    object-fit: contain;
+  }
+
+    /* Pulsante Home fisso in alto */
+  .home-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 1000;
+  }
+
+  .home-button:hover {
+    background-color: white;
+    transform: scale(1.05);
+  }
+</style>
+</head>
+
+<body>
+
+  <a href="index.html">
+  <button class="home-button">Home</button>
+  </a>
+
+
+  <section id="f80">
+    <img src="ferrarif80.png" alt="Foto Ferrari F80" class="car-img">
+    <p>Massa: 1525kg a vuoto</p>
+    <p>Potenza: 900CV dal turbo V6 più 284CV dai due motori elettrici</p>
+    <p>Prezzo a partire da 3,6 milioni di euro</p>
+  </section>
+
+  <section id="utopia">
+    <div style="
+      width: 1000px;
+      aspect-ratio: 16/9;
+      overflow: hidden;">
+      <img src="https://www.pagani.com/app/uploads/2022/09/750x118030-1258x1980.jpg" alt="Foto Pagani Utopia" class="car-img" 
+      style="
+         width: 100%;
+         height: 100%;
+         object-fit: cover;
+         object-position: center;
+       ">
+     </div>
+    <p>Massa: 1280kg a vuoto</p>
+    <p>Potenza: 864CV</p>
+    <p>Prezzo a partire da 2,15 milioni di euro</p>
+  </section>
+
+  <section id="jesko">
+    <img src="jesko2.png" alt="Foto Koenigsegg Jesko" class="car-img">
+    <p>Massa: 1420kg a vuoto</p>
+    <p>Potenza: 1600CV</p>
+    <p>Prezzo a partire da 3 milioni di euro, tuttavia sono presenti solo 125 esemplari</p>
+  </section>
+
+  <script src="https://www.gdprset.it/widget/gdpr-it-1.js" type="text/javascript"></script>
+</body>
+</html>
